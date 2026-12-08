@@ -103,7 +103,6 @@ export const skillsData = [
       'APIs REST',
       'Maven',
       'JUnit & Mockito',
-      'Vitest',
     ],
   },
   {
